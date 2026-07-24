@@ -39,6 +39,7 @@ import agcLogo from './assets/company_logo/agc_logo.png';
 import newtonschoolLogo from './assets/company_logo/newtonschool_logo.png';
 import xpediolive from "./assets/company_logo/xpediolive.png"
 import gfg from "./assets/company_logo/gfg.png"
+import Sunfocus from "./assets/company_logo/sunfocus.png"
 
 // Education Section Logo's
 import glaLogo from './assets/education_logo/gla_logo.png';
@@ -147,6 +148,25 @@ export const experiences = [
   //   ],
   // },
   {
+    id: 1,
+    img: Sunfocus,
+    role: "Software Developer Intern",
+    company: "Sunfocus Solution Pvt Ltd",
+    date: "Jan 2026 - Present",
+    desc: "Worked as a React Developer Intern at Sunfocus Solutions, building responsive web applications using React.js, JavaScript, HTML, CSS, Bootstrap, and Material UI. Developed reusable UI components, integrated REST APIs, and collaborated with the team to deliver high-quality user experiences.",
+    skills: [
+      "HTML",
+      "CSS",
+      "Javascript",
+      "React JS",
+      "Tailwind CSS",
+       "FireBase",
+        "Git",
+        "GitHub",
+      "SQL",
+    ],
+  },
+  {
     id: 0,
     img: xpediolive,
     role: "Software Developer Intern",
@@ -167,22 +187,7 @@ export const experiences = [
       // " Next Js",   
     ],
   },
-  // {
-  //   id: 2,
-  //   img: newtonschoolLogo,
-  //   role: "Frontend Intern",
-  //   company: "Newton School",
-  //   date: "September 2021 - August 2022",
-  //   desc: "Worked as a Frontend Developer Intern, designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
-  //   skills: [
-  //     "HTML",
-  //     "CSS",
-  //     "Javascript",
-  //     "Bootstrap",
-  //     "Figma",
-  //     "Material UI",
-  //   ],
-  // },
+  
 ];
 
 export const education = [
@@ -198,7 +203,7 @@ export const education = [
   {
     id: 1,
     img: mcs,
-    school: "Montessori Cambridge School , Pathankot",
+    school: "Gov. Senior Secondary School , Talwara",
     date: "2021-2022",
     grade: "88.6%",
     desc: "I have completed my 12th grade in the Non-Medical stream from Gov.Senior Secondary School, Talwara. During my schooling, I developed a strong interest in subjects like Physics, Chemistry, and Mathematics, which built the foundation for my journey into the field of computer science and engineering. I actively participated in academic and extracurricular activities that helped me strengthen my analytical thinking, teamwork, and problem-solving abilities. My time at my School played a vital role in shaping my academic discipline and curiosity for technology.",
@@ -207,7 +212,7 @@ export const education = [
   {
     id: 2,
     img: mcs,
-    school: "Montessori Cambridge School , Pathankot",
+    school: "B.B.M.B. DAV Public School , Talwara",
     date: "2019-2020",
     grade: "75.3 %",
     desc: "I have completed my 10th grade under the CBSE curriculum from D.A.V School,Talwara . My schooling years helped me build a strong academic foundation and develop essential skills such as discipline, curiosity, and a love for learning. I actively participated in various school activities that enhanced my confidence, communication, and teamwork abilities. This phase of my education played an important role in shaping my overall personality and preparing me for higher studies in the technical field.",
