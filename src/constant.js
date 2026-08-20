@@ -71,7 +71,7 @@ import disney from "./assets/work_logo/disney.png"
 
 export const SkillsInfo = [
   {
-    title: 'Web Development',
+    title: 'Frontend ',
     skills: [
       { name: 'HTML', logo: htmlLogo },
       { name: 'CSS', logo: cssLogo },
@@ -88,32 +88,32 @@ export const SkillsInfo = [
     ],
   },
   {
-    title: 'Database',
+    title: 'Backend',
     skills: [
 
       { name: 'Node JS', logo: nodejsLogo },
       { name: 'Express JS', logo: expressjsLogo },
-      { name: 'MongoDB', logo: mongodbLogo },
-      { name: 'Firebase', logo: firebaseLogo },
+    //  {  name: 'Rest APIs', logo: restapiLogo },
+    //   { name: 'Authentication / JWT', logo: authLogo },
 
     ],
   },
   {
-    title: 'Languages',
+    title: 'Database',
     skills: [
 
-      { name: 'C', logo: cLogo },
-      { name: 'C++', logo: cppLogo },
+      { name: 'MongoDB', logo: mongodbLogo },
+      { name: 'MySQl', logo: mysqlLogo },
       // { name: 'Java', logo: javaLogo },
       // { name: 'C-Sharp', logo: csharpLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
+      { name: 'Firebase', logo: firebaseLogo },
       // { name: 'TypeScript', logo: typescriptLogo },
     ],
   },
   {
     title: 'Tools',
     skills: [
-      // { name: 'Git', logo: gitLogo },
+      { name: 'Git', logo: gitLogo },
       { name: 'GitHub', logo: githubLogo },
       { name: 'VS Code', logo: vscodeLogo },
       { name: 'Postman', logo: postmanLogo },

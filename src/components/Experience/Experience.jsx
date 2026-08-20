@@ -1,8 +1,8 @@
-import React, { useState } from 'react'
+// import React, { useState } from 'react'
 import {experiences} from "../../constant"
 
 function Experience() {
-  const[single,setSingle]=useState(experiences.length==1)
+  // const[single,setSingle]=useState(experiences.length==1)
 
   return (
     <section id='experience' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custo-2'>
